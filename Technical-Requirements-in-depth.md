@@ -34,6 +34,8 @@ Also to consider but less likely are:
  - [ ] [MongoDB](https://www.mongodb.org/): `noSQL`
  - [ ] [CouchDB](http://couchdb.apache.org/): `noSQL`
 
+More on `noSQL` databases: http://www.bigdata-madesimple.com/a-deep-dive-into-nosql-a-complete-list-of-nosql-databases/
+
 ### Watcher
 
 The `watcher` is the part of the indexer that observers the system and FS for changes, i.e: file creation, destruction, modification, etc. The indexer is interested in meta-data, mime-types, etc. - not the actual contents. Query terms of most relevance are names and rather than for example the genre of a song. It is unlikely that there exists a cross-platform library for this, so some platform dependent hooks might be necessary to create.
