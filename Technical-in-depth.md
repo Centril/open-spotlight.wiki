@@ -1,4 +1,4 @@
-# Technical Requirements in depth
+# Technical in depth
 
 ## Definitions
 + `RI` refers to the [Requirements & Ideas] part of the wiki, all definitions there apply here.
