@@ -23,24 +23,15 @@ The `DBMS` of choice must therefore be/have:
  - provide `API`s for the programming language being used for the indexer.
 
 Some viable candidates are:
- - [ ] [sqlite][sqlite]: `RDBMS`
- - [ ] [UnQLite][UnQLite]: `noSQL`
+ - [ ] [sqlite](http://www.sqlite.org/): `RDBMS`
+ - [ ] [UnQLite](http://unqlite.org/features.html#kv_engine): `noSQL`
 
 Also to consider but less likely are:
- - [ ] [DBreeze][DBreeze]: `noSQL`
- - [ ] [siaqodb][siaqodb]: `noSQL`
- - [ ] [MongoDB][MongoDB]: `noSQL`
- - [ ] [CouchDB][CouchDB]: `noSQL`
+ - [ ] [DBreeze](https://dbreeze.codeplex.com/): `noSQL`
+ - [ ] [siaqodb](http://siaqodb.com/documentation/): `noSQL`
+ - [ ] [MongoDB](https://www.mongodb.org/): `noSQL`
+ - [ ] [CouchDB](http://couchdb.apache.org/): `noSQL`
 
 <!-- references -->
-
 [Requirements & Ideas]: Requirements-&-Ideas
-
-[sqlite]: http://www.sqlite.org/
-[UnQLite]: http://unqlite.org/features.html#kv_engine
-[DBreeze]: https://dbreeze.codeplex.com/
-[MongoDB]: https://www.mongodb.org/
-[siaqodb]: http://siaqodb.com/documentation/
-[CouchDB]: http://couchdb.apache.org/
-
 <!-- references -->
