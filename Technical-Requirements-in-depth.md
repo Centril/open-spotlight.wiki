@@ -26,7 +26,14 @@ The `DBMS` of choice must therefore be/have:
 
 Some viable candidates are:
  - [ ] [sqlite](http://www.sqlite.org/): `RDBMS`
+   + Most widely used embedded self-contained `RDBMS`.
+   + Can index & use memory.
+   + `C/C++` `API`
+   + Has 2 different `Rust` `API`s, both under active development:
+     - https://github.com/dckc/rust-sqlite3
+     - https://github.com/linuxfood/rustsqlite
  - [ ] [UnQLite](http://unqlite.org/features.html#kv_engine): `noSQL`
+   + `C` `API`, Can index in memory. http://unqlite.org/forum/document-store-performance-indexes
 
 Also to consider but less likely are:
  - [ ] [DBreeze](https://dbreeze.codeplex.com/): `noSQL`
