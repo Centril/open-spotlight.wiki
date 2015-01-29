@@ -49,6 +49,7 @@
 4. (T=6.2-3) Will require interpreted language (e.g: javascript, python) with rich API.
 5. (IN) Project should out-of-the-box ship many commonplace plugins such as searching Wikipedia, etc.
 6. (O) Community plugins should be installable directly via the projects search interface like package control of sublime text allows.
+7. (O) If possible use the flashlight plugin community and adhere to their API, http://flashlight.nateparrott.com/
 
 ## 7. Preferences
 1. (C) The projects preferences should as much as possible be configurable directly from the search interface.
