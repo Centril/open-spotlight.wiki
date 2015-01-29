@@ -9,6 +9,8 @@
 
 ## Indexer
 
++ [ ] Implement indexer.
+
 The indexer is what finds stuff on the users system and networks and indexes them into something that the UI then can search and display to the user.
 
 It should be runnable as a stand-alone program and provide an `API` that other applications can search, add to and, and the `API` should itself provide an `API` for querying.
@@ -31,6 +33,23 @@ Also to consider but less likely are:
  - [ ] [siaqodb](http://siaqodb.com/documentation/): `noSQL`
  - [ ] [MongoDB](https://www.mongodb.org/): `noSQL`
  - [ ] [CouchDB](http://couchdb.apache.org/): `noSQL`
+
+### Watcher
+
+The `watcher` is the part of the indexer that observers the system and FS for changes, i.e: file creation, destruction, modification, etc. The indexer is interested in meta-data, mime-types, etc. - not the actual contents. Query terms of most relevance are names and rather than for example the genre of a song. It is unlikely that there exists a cross-platform library for this, so some platform dependent hooks might be necessary to create.
+
++ [ ] Find cross platform library for tracking FS changes.
++ [ ] Write one.
+
+The `watcher` should also take care of package managers and changes in the list of programs installed.
+
+### Index `API`:
+
++ [ ] Define an `API` for custom plugins and programs to add to the index, but don't confuse it with FS index.
+
+### Query `API`:
+
++ [ ] Define an `API` for searching in the index - this is more than just the raw index, higher level search functionality should be exposed.
 
 <!-- references -->
 [Requirements & Ideas]: Requirements-&-Ideas
