@@ -24,10 +24,10 @@
 2. **(N)** Users may configure to have the system L&F.
 3. **(T=2.2)** System L&F requires that L&F library/engine be system aware. Due to the in-feasibility of covering all the various desktop environments (OS X, Gnome, KDE, Win, ...), a library that abstracts necessary parts should be used.
 
-# 3. FS (File system)
+# 3. FS
 1. **(C)** Users should be able to search FS for files, folders both locally and via network.
 2. **(C)** Once a file is marked, relevant (depending on mime, etc.) preview information should be presented.
-3. **(C)** File system access should be done with performance in mind.
+3. **(C)** FS access should be done with performance in mind.
 4. **(C)** Once an FS entry is "selected", the file or folder should either be opened with finder or opened with the associated program for the type.
 5. **(T=3.3)** Will require some sort of index driven by some sort of daemon.
 6. **(T=3.1-4)** Will require some system specific implementations, especially opening with the right associated program or finder.
