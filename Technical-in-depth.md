@@ -35,11 +35,6 @@ Some viable candidates are:
  - [ ] [UnQLite](http://unqlite.org/features.html#kv_engine): `noSQL`
    + `C` `API`, Can index in memory. http://unqlite.org/forum/document-store-performance-indexes
 
-Also to consider but less likely are:
- - [ ] [siaqodb](http://siaqodb.com/documentation/): `noSQL`
- - [ ] [MongoDB](https://www.mongodb.org/): `noSQL`
- - [ ] [CouchDB](http://couchdb.apache.org/): `noSQL`
-
 More on `noSQL` databases: http://www.bigdata-madesimple.com/a-deep-dive-into-nosql-a-complete-list-of-nosql-databases/
 
 ### Watcher
