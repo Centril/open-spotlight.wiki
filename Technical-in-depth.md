@@ -53,6 +53,8 @@ The `watcher` is the part of the indexer that observers the system and FS for ch
 
 The `watcher` should also take care of package managers and changes in the list of programs installed.
 
+#### File Altercation Monitor (FAMD)
+
 FOSS Indexers of interest:
 + http://docfetcher.sourceforge.net/en/index.html (Win, OS X, Linux), problematic, EPL, not GPL3 compliant, dont use source code!
 + http://locate32.cogit.net/ (Win), BSD license.
@@ -62,6 +64,14 @@ FOSS Indexers of interest:
 
 Stack overflow question:
 + http://stackoverflow.com/questions/28227352/background-file-indexer-win-nix-crossplatform
+
+How to track changes:
++ http://en.wikipedia.org/wiki/File_Alteration_Monitor, NFS aware == great for network
++ http://www.linuxdevcenter.com/pub/a/linux/2004/12/16/fam.html
++ http://en.wikipedia.org/wiki/Inotify (Linux only)
++ http://en.wikipedia.org/wiki/Gamin (Linux => Inotify, FreeBSD => kqueue)
++ http://en.wikipedia.org/wiki/FSEvents (OS X > 10.7 (Lion), target >= Yosemite 10.10)
++ http://en.wikipedia.org/wiki/Libevent (Platform Independent!)
 
 ### Index `API`:
 
