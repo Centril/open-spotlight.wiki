@@ -72,6 +72,8 @@ How to track changes:
 + http://en.wikipedia.org/wiki/Gamin (Linux => Inotify, FreeBSD => kqueue)
 + http://en.wikipedia.org/wiki/FSEvents (OS X > 10.7 (Lion), target >= Yosemite 10.10)
 + http://en.wikipedia.org/wiki/Libevent (Platform Independent!)
++ Even better: https://github.com/facebook/hhvm/issues/2047
++ Winner: https://github.com/libuv/libuv, used by rust via libgreen.
 
 ### Index `API`:
 
