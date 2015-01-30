@@ -6,6 +6,7 @@
 + `DBMS` refers to a database management system.
 + `RDBMS` refers to a relational-DBMS.
 + `noSQL` refers to a non-SQL based DBMS, commonly a document or object based DBMS.
++ `BFI` refers to Background File Indexing.
 
 ## Indexer
 
@@ -53,7 +54,14 @@ The `watcher` is the part of the indexer that observers the system and FS for ch
 The `watcher` should also take care of package managers and changes in the list of programs installed.
 
 FOSS Indexers of interest:
-+ http://docfetcher.sourceforge.net/en/index.html, problematic, EPL, not GPL3 compliant, dont use source code!
++ http://docfetcher.sourceforge.net/en/index.html (Win, OS X, Linux), problematic, EPL, not GPL3 compliant, dont use source code!
++ http://locate32.cogit.net/ (Win), BSD license.
++ https://wiki.gnome.org/Projects/Tracker/WhatIsTracker (Nix), probably uses `BFI`, GPL2
++ http://en.wikipedia.org/wiki/Recoll (Nix), using inotify & cron == scheduling, can use `BFI`. Lessons on multithreading! GPL.
++ http://en.wikipedia.org/wiki/Strigi (Nix, Win), LGPL, interesting: suspend on low battery, etc.
+
+Stack overflow question:
++ http://stackoverflow.com/questions/28227352/background-file-indexer-win-nix-crossplatform
 
 ### Index `API`:
 
