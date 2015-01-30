@@ -36,7 +36,6 @@ Some viable candidates are:
    + `C` `API`, Can index in memory. http://unqlite.org/forum/document-store-performance-indexes
 
 Also to consider but less likely are:
- - [ ] [DBreeze](https://dbreeze.codeplex.com/): `noSQL`
  - [ ] [siaqodb](http://siaqodb.com/documentation/): `noSQL`
  - [ ] [MongoDB](https://www.mongodb.org/): `noSQL`
  - [ ] [CouchDB](http://couchdb.apache.org/): `noSQL`
