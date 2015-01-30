@@ -53,7 +53,7 @@ The `watcher` is the part of the indexer that observers the system and FS for ch
 The `watcher` should also take care of package managers and changes in the list of programs installed.
 
 FOSS Indexers of interest:
-+ http://docfetcher.sourceforge.net/en/index.html
++ http://docfetcher.sourceforge.net/en/index.html, problematic, EPL, not GPL3 compliant, dont use source code!
 
 ### Index `API`:
 
