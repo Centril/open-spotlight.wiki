@@ -73,7 +73,10 @@ How to track changes:
 + http://en.wikipedia.org/wiki/FSEvents (OS X > 10.7 (Lion), target >= Yosemite 10.10)
 + http://en.wikipedia.org/wiki/Libevent (Platform Independent!)
 + Even better: https://github.com/facebook/hhvm/issues/2047
-+ Winner: https://github.com/libuv/libuv, used by rust via libgreen.
++ Winner: https://github.com/libuv/libuv, used by rust via `libgreen`.
++ Or not... unfortunately, `libuv` doesn't expose enough events. https://github.com/emcrisostomo/fswatch is close, but that's not enough either, it doesnt support Windows.
++ BSD only has `kqueue` which is severely limited in the amount of files it can track. https://github.com/dmatveev/libinotify-kqueue is a reasonable fix - the current issues the fix has doesn't affect the events that we are most interested in.
++ Will need to roll own library, first order of business.
 
 ### Index `API`:
 
