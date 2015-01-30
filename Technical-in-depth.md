@@ -32,8 +32,14 @@ Some viable candidates are:
    + Has 2 different `Rust` `API`s, both under active development:
      - https://github.com/dckc/rust-sqlite3
      - https://github.com/linuxfood/rustsqlite
+ - [ ] [ejdb](https://github.com/Softmotions/ejdb): `noSQL`
+   + `C` `API`
+   + no `Rust` `API`
  - [ ] [UnQLite](http://unqlite.org/features.html#kv_engine): `noSQL`
-   + `C` `API`, Can index in memory. http://unqlite.org/forum/document-store-performance-indexes
+   + `C` `API`
+   + no `Rust` `API`
+   + Can index in memory
+   + http://unqlite.org/forum/document-store-performance-indexes
 
 More on `noSQL` databases: http://www.bigdata-madesimple.com/a-deep-dive-into-nosql-a-complete-list-of-nosql-databases/
 
