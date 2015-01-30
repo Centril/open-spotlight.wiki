@@ -52,6 +52,9 @@ The `watcher` is the part of the indexer that observers the system and FS for ch
 
 The `watcher` should also take care of package managers and changes in the list of programs installed.
 
+FOSS Indexers of interest:
++ http://docfetcher.sourceforge.net/en/index.html
+
 ### Index `API`:
 
 + [ ] Define an `API` for custom plugins and programs to add to the index, but don't confuse it with FS index.
